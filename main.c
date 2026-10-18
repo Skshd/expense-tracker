@@ -4,3 +4,4 @@ int main() {
     printf("Expense Tracker\n");
     return 0;
 }
+// add expense
